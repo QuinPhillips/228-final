@@ -7,29 +7,121 @@
     <title>Quin's Travel Blog</title>
 
     <style>
+      body {
+        background-color: #f7f4ee;
+        color: #252923;
+        font-family: Georgia, "Times New Roman", serif;
+      }
+
+      .opening {
+        background-position: center;
+        height: 450px;
+        padding: 40px;
+        position: relative;
+      }
+
+      /* AI assistance: ChatGPT suggested object-fit: cover; because simpler image sizing methods distorted the image framing. This property keeps the image's proportions while filling its container.
+         Date: 2026-11-30 */
+
+      .opening img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      .opening-text {
+        position: relative;
+        color: white;
+      }
+
+      .opening-text .eyebrow {
+        font-family: Arial, sans-serif;
+      }
+
+      .opening-text a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .opening-text p {
+        font-family: Arial, sans-serif;
+      }
+
+      .Explore-the-journal {
+        font-family: Arial, sans-serif;
+      }
+
+      .opening-text h1 {
+        max-width: 760px;
+        margin: 18px 0;
+        font-size: 80px;
+        line-height: .98;
+        font-weight: normal;
+      }
+
       .container {
         width: 1200px;
         margin: auto;
       }
 
       .topbar {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 22px 7%;
-        border-bottom: 1px solid #dedbd2;
+        padding: 22px;
+        border-bottom: 5px solid white;
         font-family: Arial, sans-serif;
         font-size: 13px;
         letter-spacing: 1px;
       }
 
+      .brand {
+        display: inline-block;
+        width: 49%;
+      }
+
+      .topbar nav {
+        display: inline-block;
+        width: 49%;
+        text-align: right;
+      }
+
       .topbar a {
-        text-decoration: none;
         color: black;
       }
 
       .topbar nav a {
         margin-left: 25px;
+      }
+
+      .travel-archive {
+        padding: 60px 40px;
+        text-align: center;
+      }
+
+      .travel-years {
+        display: grid;
+        grid-template-columns: 20% 20% 20% 20% 20%;
+        gap: 10px;
+      }
+
+      .travel-years img {
+        width: 100%;
+        height: 170px;
+      }
+
+      .travel-years p {
+        background-color: #444444;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin: 0;
+        font-size: 24px;
+      }
+
+      .travel-archive h2 {
+        font-weight: normal;
+        font-size: 35px;
       }
     </style>
   </head>
@@ -52,28 +144,70 @@
 
       </header>
 
+      <section class="opening">
 
-    <section class="abovetitle">
+        <img src="IMG_4215.JPG" alt="Travel landscape">
 
-      <div class="eyebrow">
-        A personal travel journal · 2022—2026
-      </div>
+        <div class="opening-text">
 
-      <h1>
-        Somewhere,<br>
-        along the way.
-      </h1>
+          <div class="eyebrow">
+            A PERSONAL TRAVEL JOURNAL - 2022-2026
+          </div>
 
-      <p>
-        A collection of places I've been, things I've seen,
-        and little moments I don't want to forget.
-        One trip at a time.
-      </p>
+          <h1>
+            Somewhere,<br>
+            along the way.
+          </h1>
 
-      <a class="Explore-the-journal" href="#journal">
-        EXPLORE THE JOURNAL
-      </a>
+          <p>
+            A collection of places I've been, things I've seen, and little moments <br>I don't want to forget.
+            One trip at a time.
+          </p>
 
-    </section>
+          <a class="Explore-the-journal" href="#journal">
+            <br>EXPLORE THE JOURNAL
+          </a>
+
+        </div>
+
+      </section>
+      <section class="travel-archive" id="journal">
+        
+        /* make sure you come back and add pictues chud!!! */
+        
+        /* make sure you come back and add pictues chud!!! */
+        
+        <h2>The Travel Archive</h2>
+
+        <div class="travel-years">
+
+          <a href="#2022">
+            <img src="2022.jpg" alt="Travel memories from 2022">
+            <p>2022</p>
+          </a>
+
+          <a href="#2023">
+            <img src="2023.jpg" alt="Travel memories from 2023">
+            <p>2023</p>
+          </a>
+
+          <a href="#2024">
+            <img src="2024.jpg" alt="Travel memories from 2024">
+            <p>2024</p>
+          </a>
+
+          <a href="#2025">
+            <img src="2025.jpg" alt="Travel memories from 2025">
+            <p>2025</p>
+          </a>
+
+          <a href="#2026">
+            <img src="2026.jpg" alt="Travel memories from 2026">
+            <p>2026</p>
+          </a>
+
+        </div>
+
+      </section>
   </body>
 </html>
