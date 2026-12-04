@@ -19,8 +19,19 @@
         position: relative;
       }
 
-      /* AI assistance: ChatGPT suggested object-fit: cover; because simpler image sizing methods distorted the image framing. This property keeps the image's proportions while filling its container.
-         Date: 2026-11-30 */
+      /*
+AI assistance: ChatGPT suggested object-fit: cover
+for the following image selectors:
+- .opening img
+- .travel-years img
+- .destination-photos img
+
+Purpose: Prevents images from stretching by cropping
+them to fill their assigned dimensions.
+
+Tool: ChatGPT
+Dates: 2026-11-30 and 2026-12-04
+*/
 
       .opening img {
         width: 100%;
@@ -107,6 +118,7 @@
       .travel-years img {
         width: 100%;
         height: 170px;
+        object-fit: cover;
       }
 
       .travel-years p {
@@ -176,12 +188,13 @@
       }
 
       .destination p {
-  font-family: Arial, sans-serif;
-  font-size: 15px;
-  line-height: 1.7;
-  max-width: 850px;
-  margin-top: 20px;
-}
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        line-height: 1.7;
+        max-width: 850px;
+        margin-top: 20px;
+      }
+
       .destination-photos img {
         width: 100%;
         height: 200px;
@@ -264,7 +277,7 @@
           </a>
 
           <a href="#2026">
-            <img src="2026.jpg" alt="Travel memories from 2026">
+            <img src="2026travelmemory.jpeg" alt="Travel memories from 2026">
             <p>2026</p>
           </a>
         </div>
@@ -310,15 +323,15 @@
             <h3>Hawaii</h3>
 
             <div class="destination-photos">
-              <img src="hawaii-1.jpg" alt="Hawaii travel photo 1">
-              <img src="hawaii-2.jpg" alt="Hawaii travel photo 2">
-              <img src="hawaii-3.jpg" alt="Hawaii travel photo 3">
-              <img src="hawaii-4.jpg" alt="Hawaii travel photo 4">
-                <p>
-    Write about your Hawaii trip here!
-    Talk about your favourite places, experiences,
-    and memories.
-  </p>
+              <img src="2026hawaiiimg1.jpeg" alt="Hawaii travel photo 1">
+              <img src="2026hawaiiimg2.JPG" alt="Hawaii travel photo 2">
+              <img src="2026hawaiiimg3.JPG" alt="Hawaii travel photo 3">
+              <img src="2026hawaiiimg4.JPG" alt="Hawaii travel photo 4">
+              <p>
+                Write about your Hawaii trip here!
+                Talk about your favourite places, experiences,
+                and memories.
+              </p>
             </div>
 
           </div>
@@ -328,14 +341,14 @@
             <h3>Alberta</h3>
 
             <div class="destination-photos">
-              <img src="alberta-1.jpg" alt="Alberta travel photo 1">
-              <img src="alberta-2.jpg" alt="Alberta travel photo 2">
-              <img src="alberta-3.jpg" alt="Alberta travel photo 3">
-              <img src="alberta-4.jpg" alt="Alberta travel photo 4">
-                <p>
-    Write about your alberta trip here!
-    Talk about your favourite places, experiences, and memories.
-  </p>
+              <img src="2026albertaimg1.jpeg" alt="Alberta travel photo 1">
+              <img src="2026albertaimg2.jpeg" alt="Alberta travel photo 2">
+              <img src="2026albertaimg3.jpeg" alt="Alberta travel photo 3">
+              <img src="2026albertaimg4.jpeg" alt="Alberta travel photo 4">
+              <p>
+                Write about your alberta trip here!
+                Talk about your favourite places, experiences, and memories.
+              </p>
             </div>
 
           </div>
