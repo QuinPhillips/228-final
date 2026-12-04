@@ -122,33 +122,71 @@
         font-weight: normal;
         font-size: 35px;
       }
-      
+
       .about-me {
-  display: grid;
-  grid-template-columns: 60% 40%;
-  padding: 60px 40px;
-  align-items: center;
-}
+        display: grid;
+        grid-template-columns: 60% 40%;
+        padding: 60px 40px;
+        align-items: center;
+      }
 
-.about-me-text {
-  padding-right: 40px;
-}
+      .about-me-text {
+        padding-right: 40px;
+      }
 
-.about-me h2 {
-  font-size: 35px;
-  font-weight: normal;
-  margin-bottom: 25px;
-}
+      .about-me h2 {
+        font-size: 35px;
+        font-weight: normal;
+        margin-bottom: 25px;
+      }
 
-.about-me p {
+      .about-me p {
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+      }
+
+      .about-me img {
+        width: 100%;
+        height: auto;
+      }
+
+      .year-section {
+        padding: 60px 40px;
+      }
+
+      .year-section h2 {
+        font-size: 35px;
+        font-weight: normal;
+      }
+
+      .destination {
+        margin-bottom: 45px;
+      }
+
+      .destination h3 {
+        font-size: 26px;
+        font-weight: normal;
+        margin-bottom: 15px;
+      }
+
+      .destination-photos {
+        display: grid;
+        grid-template-columns: 24% 24% 24% 24%;
+        gap: 10px;
+      }
+
+      .destination p {
   font-family: Arial, sans-serif;
+  font-size: 15px;
   line-height: 1.7;
+  max-width: 850px;
+  margin-top: 20px;
 }
-
-.about-me img {
-  width: 100%;
-  height: auto;
-}
+      .destination-photos img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
     </style>
   </head>
 
@@ -198,9 +236,9 @@
 
       </section>
       <section class="travel-archive" id="journal">
-        
-<!-- make sure you come bacno id add pictures chud!!! -->
-        
+
+        <!-- make sure you come bacno id add pictures chud!!! -->
+
         <h2>The Travel Archive</h2>
 
         <div class="travel-years">
@@ -229,31 +267,86 @@
             <img src="2026.jpg" alt="Travel memories from 2026">
             <p>2026</p>
           </a>
+        </div>
+
+      </section>
+
+      <section class="about-me" id="about">
+
+        <div class="about-me-text">
+
+          <h2>About Me</h2>
+
+          <p>
+            Hi, I'm Quin. I created this journal to keep track of the places I've visited, the experiences I've had, and the memories I want to hold on to.
+
+          </p>
+
+          <p>
+            Travelling has made me more grateful for the life I've lived and the opportunities I've had along the way. It's opened my eyes to different cultures, perspectives, and ways of seeing the world. From art and architecture to everyday traditions and little details, every place has something new to teach me.
+
+          </p>
+          <p>
+            For me, travelling isn't just about discovering new destinations. It's about stepping outside of what I know, appreciating the world around me, and realizing just how many different ways there are to experience life.
+          </p>
+          <p>
+            This is a place where I can look back on those adventures, celebrate the moments that made them special, and share a little piece of the world through my eyes.
+          </p>
 
         </div>
-<section class="about-me" id="about">
 
-  <div class="about-me-text">
+        <img src="about-me.jpg" alt="A photo of me">
 
-    <h2>About Me</h2>
-
-    <p>
-      Hi, I'm Quin. I created this journal to keep track
-      of the places I've visited, the experiences I've had,
-      and the memories I want to hold on to.
-    </p>
-
-    <p>
-      From travelling to new destinations to discovering
-      little things along the way, this is a place where
-      I can look back on my adventures and share my stories.
-    </p>
-
-  </div>
-
-  <img src="about-me.jpg" alt="A photo of me">
-
-</section>
       </section>
+      <section id="travels">
+
+        <!-- 2026 -->
+        <section class="year-section" id="2026">
+
+          <h2>2026</h2>
+
+          <div class="destination">
+
+            <h3>Hawaii</h3>
+
+            <div class="destination-photos">
+              <img src="hawaii-1.jpg" alt="Hawaii travel photo 1">
+              <img src="hawaii-2.jpg" alt="Hawaii travel photo 2">
+              <img src="hawaii-3.jpg" alt="Hawaii travel photo 3">
+              <img src="hawaii-4.jpg" alt="Hawaii travel photo 4">
+                <p>
+    Write about your Hawaii trip here!
+    Talk about your favourite places, experiences,
+    and memories.
+  </p>
+            </div>
+
+          </div>
+
+          <div class="destination">
+
+            <h3>Alberta</h3>
+
+            <div class="destination-photos">
+              <img src="alberta-1.jpg" alt="Alberta travel photo 1">
+              <img src="alberta-2.jpg" alt="Alberta travel photo 2">
+              <img src="alberta-3.jpg" alt="Alberta travel photo 3">
+              <img src="alberta-4.jpg" alt="Alberta travel photo 4">
+                <p>
+    Write about your alberta trip here!
+    Talk about your favourite places, experiences, and memories.
+  </p>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- 2025, 2024, 2023 and 2022 will go here later -->
+
+      </section>
+
+    </div>
+
   </body>
 </html>
